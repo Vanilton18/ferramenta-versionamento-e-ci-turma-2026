@@ -1,5 +1,6 @@
 CARDAPIO DA LANCHONETE
-Lanche: X-Burger
+Lanche: X-Salada
 Bebida: Suco de laranja
 Sobremesa: Pudim
-Alteração no local
+Alteração no remoto
+Resolvendo conflito
